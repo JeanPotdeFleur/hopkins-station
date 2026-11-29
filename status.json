@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-11-28T17:50:11Z",
+  "generated_utc": "2026-11-29T16:00:41Z",
   "health": {
     "verdict": "nominal",
     "faults": [],
     "notes": []
   },
   "morning": {
-    "captured_utc": "2026-11-28T16:00:41Z",
+    "captured_utc": "2026-11-29T16:00:41Z",
     "cameras": [
       {
         "serial": "24260192",
         "frames": 52,
         "missed": 0,
         "exposure_us": 14997.0,
-        "gain_db": 0.8
+        "gain_db": 9.4
       },
       {
         "serial": "24260193",
         "frames": 52,
         "missed": 0,
         "exposure_us": 14997.0,
-        "gain_db": 3.5
+        "gain_db": 11.1
       }
     ],
     "radiometry": {
-      "sat_pct": 18.05,
-      "p50": 72,
+      "sat_pct": 2.31,
+      "p50": 105,
       "p999": 255,
       "pmax": 255
     },
     "exposure_us": 14997.0,
-    "gain_db": 0.8
+    "gain_db": 9.4
   },
   "plan": {
     "source": "plan",
@@ -53,16 +53,16 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 35.9,
+    "soc_temp_c": 30.4,
     "throttled": "0x0",
-    "uptime": "up 1 week, 17 hours, 45 minutes",
+    "uptime": "up 1 week, 1 day, 15 hours, 55 minutes",
     "pps_pulsing": true
   },
   "storage": [
     {
       "mount": "/mnt/vault",
-      "free_gb": 7463.4,
-      "used_pct": 6
+      "free_gb": 7308.5,
+      "used_pct": 8
     },
     {
       "mount": "/mnt/vault2",
@@ -71,6 +71,18 @@
     }
   ],
   "bursts": [
+    {
+      "id": "2026-11-28T18-00-06Z",
+      "volume": "/mnt/vault",
+      "note": "One burst today is sufficient: good waves and foam, but 10am and 2pm have near-identical waves and tides so capturing both is redundant.",
+      "slot": "1000",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.491,
+      "ended_utc": "2026-11-28T18:40:08Z"
+    },
     {
       "id": "2026-11-27T22-00-06Z",
       "volume": "/mnt/vault2",
@@ -130,31 +142,19 @@
       "lost": 2849,
       "mbps": 3.08117,
       "ended_utc": "2026-11-21T01:50:02Z"
-    },
-    {
-      "id": "2026-10-22T17-00-06Z",
-      "volume": "/mnt/vault",
-      "note": "",
-      "slot": "1000",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.5003,
-      "ended_utc": "2026-10-22T17:40:08Z"
     }
   ],
   "verify": [
     "[PASS] 2026-11-26T22-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "[PASS] 2026-11-27T22-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "",
-    "84/85 burst(s) passed"
+    "85/86 burst(s) passed"
   ],
   "journal_anomalies_24h": 0,
   "timers": [
-    "Sat 2026-11-28 18:00:00 UTC    9min Fri 2026-11-27 18:00:00 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Sat 2026-11-28 22:00:00 UTC 4h 9min Fri 2026-11-27 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "Sun 2026-11-29 16:00:00 UTC     22h Sat 2026-11-28 16:00:06 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
-    "-                                 - Sat 2026-11-28 17:50:06 UTC       6s ago hydro-plan.timer       hydro-plan.service"
+    "Sun 2026-11-29 17:50:00 UTC 1h 49min Sat 2026-11-28 17:50:06 UTC 22h ago hydro-plan.timer       hydro-plan.service",
+    "Sun 2026-11-29 18:00:00 UTC 1h 59min Sat 2026-11-28 18:00:00 UTC 22h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Sun 2026-11-29 22:00:00 UTC 5h 59min Sat 2026-11-28 22:00:00 UTC 18h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "-                                  - Sun 2026-11-29 16:00:06 UTC 38s ago hydro-morning.timer    hydro-morning.service"
   ]
 }
