@@ -1,8 +1,10 @@
 {
-  "generated_utc": "2026-11-30T16:00:41Z",
+  "generated_utc": "2026-11-30T17:50:07Z",
   "health": {
-    "verdict": "nominal",
-    "faults": [],
+    "verdict": "fault",
+    "faults": [
+      "no burst in the last 36 hours"
+    ],
     "notes": []
   },
   "morning": {
@@ -33,15 +35,16 @@
     "gain_db": 7.2
   },
   "plan": {
-    "source": "plan",
-    "date": "2026-11-29",
-    "date_from": "committed",
-    "bursts": 0,
-    "slots": [],
+    "source": "default",
+    "date": "2026-11-30",
+    "bursts": 2,
+    "slots": [
+      "1000",
+      "1400"
+    ],
     "exposure_us": null,
-    "reason": "accepted, dated by committed date",
-    "note": "Rainy day with small waves",
-    "resolved_utc": "2026-11-29T17:50:08Z"
+    "reason": "no plan set for today",
+    "resolved_utc": "2026-11-30T17:50:07Z"
   },
   "settings": {
     "exposure_us": 6000,
@@ -51,9 +54,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 29.8,
+    "soc_temp_c": 33.6,
     "throttled": "0x0",
-    "uptime": "up 1 week, 2 days, 15 hours, 55 minutes",
+    "uptime": "up 1 week, 2 days, 17 hours, 44 minutes",
     "pps_pulsing": true
   },
   "storage": [
@@ -150,9 +153,9 @@
   ],
   "journal_anomalies_24h": 0,
   "timers": [
-    "Mon 2026-11-30 17:50:00 UTC 1h 49min Sun 2026-11-29 17:50:06 UTC 22h ago hydro-plan.timer       hydro-plan.service",
-    "Mon 2026-11-30 18:00:00 UTC 1h 59min Sun 2026-11-29 18:00:00 UTC 22h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Mon 2026-11-30 22:00:00 UTC 5h 59min Sun 2026-11-29 22:00:00 UTC 18h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "-                                  - Mon 2026-11-30 16:00:06 UTC 37s ago hydro-morning.timer    hydro-morning.service"
+    "Mon 2026-11-30 18:00:00 UTC    9min Sun 2026-11-29 18:00:00 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Mon 2026-11-30 22:00:00 UTC 4h 9min Sun 2026-11-29 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "Tue 2026-12-01 16:00:00 UTC     22h Mon 2026-11-30 16:00:06 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
+    "-                                 - Mon 2026-11-30 17:50:06 UTC       3s ago hydro-plan.timer       hydro-plan.service"
   ]
 }
