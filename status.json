@@ -1,10 +1,8 @@
 {
-  "generated_utc": "2026-12-04T18:12:29Z",
+  "generated_utc": "2026-12-04T20:30:29Z",
   "health": {
-    "verdict": "fault",
-    "faults": [
-      "no burst in the last 36 hours"
-    ],
+    "verdict": "attention",
+    "faults": [],
     "notes": [
       "1 journal anomalies in 24 hours",
       "no morning capture this cycle"
@@ -24,17 +22,19 @@
     "resolved_utc": "2026-12-04T18:12:26Z"
   },
   "settings": {
-    "exposure_us": 6000,
+    "exposure_us": 4000,
     "gain_db": "0",
     "trigger": "line2"
   },
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 27.1,
+    "soc_temp_c": 29.8,
     "throttled": "0x0",
-    "uptime": "up 1 minute",
-    "pps_pulsing": true
+    "uptime": "up 2 hours, 19 minutes",
+    "pps_pulsing": true,
+    "ip_address": "10.35.136.58",
+    "ip_interface": "wlx289401cbd0de"
   },
   "storage": [
     {
@@ -44,11 +44,23 @@
     },
     {
       "mount": "/mnt/vault2",
-      "free_gb": 7007.6,
-      "used_pct": 12
+      "free_gb": 6852.7,
+      "used_pct": 14
     }
   ],
   "bursts": [
+    {
+      "id": "2026-12-04T18-12-29Z",
+      "volume": "/mnt/vault2",
+      "note": "",
+      "slot": "1000",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4965,
+      "ended_utc": "2026-12-04T18:52:31Z"
+    },
     {
       "id": "2026-12-02T18-00-06Z",
       "volume": "/mnt/vault",
@@ -86,6 +98,18 @@
       "ended_utc": "2026-11-30T22:40:08Z"
     },
     {
+      "id": "2026-11-30T18-00-06Z",
+      "volume": "/mnt/vault2",
+      "note": "",
+      "slot": "1000",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4926,
+      "ended_utc": "2026-11-30T18:40:08Z"
+    },
+    {
       "id": "2026-11-28T18-00-06Z",
       "volume": "/mnt/vault",
       "note": "One burst today is sufficient: good waves and foam, but 10am and 2pm have near-identical waves and tides so capturing both is redundant.",
@@ -96,43 +120,20 @@
       "lost": 0,
       "mbps": 64.491,
       "ended_utc": "2026-11-28T18:40:08Z"
-    },
-    {
-      "id": "2026-11-27T18-00-06Z",
-      "volume": "/mnt/vault",
-      "note": "",
-      "slot": "1000",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4909,
-      "ended_utc": "2026-11-27T18:40:08Z"
-    },
-    {
-      "id": "2026-11-26T18-00-06Z",
-      "volume": "/mnt/vault",
-      "note": "normal day",
-      "slot": "1000",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4918,
-      "ended_utc": "2026-11-26T18:40:08Z"
     }
   ],
   "verify": [
-    "[FAIL] 2026-12-04T18-12-29Z  5/4800 frames  ring ?  0.0 MB/s  4020c9a",
-    "         ERROR   no summary: the burst was interrupted before a clean shutdown",
+    "[PASS] 2026-12-01T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
+    "[PASS] 2026-12-04T18-12-29Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "",
-    "89/91 burst(s) passed"
+    "90/91 burst(s) passed"
   ],
   "journal_anomalies_24h": 1,
   "timers": [
-    "Fri 2026-12-04 22:00:00 UTC 3h 47min Fri 2026-12-04 18:12:24 UTC 10s ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "-                                  - Fri 2026-12-04 18:12:24 UTC 10s ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "-                                  - Fri 2026-12-04 18:12:24 UTC 10s ago hydro-morning.timer    hydro-morning.service",
-    "-                                  - Fri 2026-12-04 18:12:24 UTC 10s ago hydro-plan.timer       hydro-plan.service"
+    "Fri 2026-12-04 22:00:00 UTC 1h 29min Fri 2026-12-04 18:12:24 UTC 2h 18min ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "Sat 2026-12-05 16:00:00 UTC      19h Fri 2026-12-04 18:12:24 UTC 2h 18min ago hydro-morning.timer    hydro-morning.service",
+    "Sat 2026-12-05 17:50:00 UTC      21h Fri 2026-12-04 18:12:24 UTC 2h 18min ago hydro-plan.timer       hydro-plan.service",
+    "Sat 2026-12-05 18:00:00 UTC      21h Fri 2026-12-04 18:12:24 UTC 2h 18min ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Sat 2026-12-05 20:00:00 UTC      23h Fri 2026-12-04 20:00:00 UTC    30min ago hydro-burst-1200.timer hydro-slot@1200.service"
   ]
 }
