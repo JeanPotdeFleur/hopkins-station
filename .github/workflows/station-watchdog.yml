@@ -1,0 +1,75 @@
+# Missed-status alert for station
+
+
+name: Station watchdog
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly, off the hour to avoid GitHub's busiest minute
+  workflow_dispatch:        # "Run workflow" button, for testing
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: station-watchdog
+  cancel-in-progress: false
+
+env:
+  MAX_AGE_HOURS: "23"
+  NOTIFY: "@alexwashburn1"
+  LABEL: station-offline
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Measure the age of the newest status
+        id: age
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, datetime, subprocess
+          now = datetime.datetime.now(datetime.timezone.utc)
+          try:
+              ts = json.load(open("status.json"))["generated_utc"]
+              last = datetime.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+          except Exception:
+              # Unreadable status: fall back to when the file was last committed.
+              ts = subprocess.run(["git", "log", "-1", "--format=%cI", "--", "status.json"],
+                                  capture_output=True, text=True).stdout.strip()
+              last = datetime.datetime.fromisoformat(ts)
+          hours = (now - last).total_seconds() / 3600
+          print(f"last={last.strftime('%Y-%m-%d %H:%M UTC')}")
+          print(f"hours={hours:.1f}")
+          print(f"stale={'true' if hours > float(os.environ['MAX_AGE_HOURS']) else 'false'}")
+          EOF
+          cat "$GITHUB_OUTPUT"
+
+      - name: Open or close the offline issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STALE: ${{ steps.age.outputs.stale }}
+          LAST: ${{ steps.age.outputs.last }}
+          HOURS: ${{ steps.age.outputs.hours }}
+        run: |
+          gh label create "$LABEL" --color B60205 \
+             --description "Opened by the station watchdog" 2>/dev/null || true
+          open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
+
+          if [ "$STALE" = "true" ] && [ -z "$open" ]; then
+            gh issue create --label "$LABEL" \
+              --title "Station offline: no status for ${HOURS} h" \
+              --body "${NOTIFY} The station has not pushed a status for **${HOURS} hours** (last status ${LAST}).
+
+          Likely causes, most likely first: lost power (check the circuit breaker), lost Wi-Fi, or the status timer stopped. After power is back it should push within a minute or two of booting; the status page then shows its new network address.
+
+          This issue closes itself when a fresh status arrives."
+          elif [ "$STALE" = "false" ] && [ -n "$open" ]; then
+            gh issue comment "$open" --body "${NOTIFY} Station back online: fresh status at ${LAST}."
+            gh issue close "$open"
+          else
+            echo "No change (stale=${STALE}, open issue=${open:-none})."
+          fi
