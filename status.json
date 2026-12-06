@@ -1,37 +1,35 @@
 {
-  "generated_utc": "2026-12-05T17:50:01Z",
+  "generated_utc": "2026-12-06T16:00:35Z",
   "health": {
-    "verdict": "attention",
+    "verdict": "nominal",
     "faults": [],
-    "notes": [
-      "1 journal anomalies in 24 hours"
-    ]
+    "notes": []
   },
   "morning": {
-    "captured_utc": "2026-12-05T16:00:35Z",
+    "captured_utc": "2026-12-06T16:00:35Z",
     "cameras": [
       {
         "serial": "24260192",
-        "frames": 51,
+        "frames": 52,
         "missed": 0,
-        "exposure_us": 9910.0,
+        "exposure_us": 11921.0,
         "gain_db": 0.0
       },
       {
         "serial": "24260193",
-        "frames": 51,
+        "frames": 52,
         "missed": 0,
         "exposure_us": 14997.0,
-        "gain_db": 2.4
+        "gain_db": 2.7
       }
     ],
     "radiometry": {
-      "sat_pct": 0.67,
-      "p50": 64,
+      "sat_pct": 0.12,
+      "p50": 61,
       "p999": 255,
       "pmax": 255
     },
-    "exposure_us": 9910.0,
+    "exposure_us": 11921.0,
     "gain_db": 0.0
   },
   "plan": {
@@ -54,9 +52,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 30.4,
+    "soc_temp_c": 25.9,
     "throttled": "0x0",
-    "uptime": "up 23 hours, 38 minutes",
+    "uptime": "up 1 day, 21 hours, 49 minutes",
     "pps_pulsing": true,
     "ip_address": "10.35.136.58",
     "ip_interface": "wlx289401cbd0de"
@@ -64,16 +62,40 @@
   "storage": [
     {
       "mount": "/mnt/vault",
-      "free_gb": 6843.8,
-      "used_pct": 14
+      "free_gb": 6688.9,
+      "used_pct": 16
     },
     {
       "mount": "/mnt/vault2",
-      "free_gb": 6852.7,
-      "used_pct": 14
+      "free_gb": 6697.8,
+      "used_pct": 16
     }
   ],
   "bursts": [
+    {
+      "id": "2026-12-05T22-00-06Z",
+      "volume": "/mnt/vault",
+      "note": "",
+      "slot": "1400",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4879,
+      "ended_utc": "2026-12-05T22:40:08Z"
+    },
+    {
+      "id": "2026-12-05T18-00-06Z",
+      "volume": "/mnt/vault2",
+      "note": "",
+      "slot": "1000",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4879,
+      "ended_utc": "2026-12-05T18:40:08Z"
+    },
     {
       "id": "2026-12-04T22-00-06Z",
       "volume": "/mnt/vault",
@@ -121,44 +143,20 @@
       "lost": 0,
       "mbps": 64.4922,
       "ended_utc": "2026-12-01T18:40:08Z"
-    },
-    {
-      "id": "2026-11-30T22-00-06Z",
-      "volume": "/mnt/vault",
-      "note": "",
-      "slot": "1400",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4927,
-      "ended_utc": "2026-11-30T22:40:08Z"
-    },
-    {
-      "id": "2026-11-30T18-00-06Z",
-      "volume": "/mnt/vault2",
-      "note": "",
-      "slot": "1000",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4926,
-      "ended_utc": "2026-11-30T18:40:08Z"
     }
   ],
   "verify": [
-    "[PASS] 2026-12-01T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "[PASS] 2026-12-04T18-12-29Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
+    "[PASS] 2026-12-05T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "",
-    "91/92 burst(s) passed"
+    "93/94 burst(s) passed"
   ],
-  "journal_anomalies_24h": 1,
+  "journal_anomalies_24h": 0,
   "timers": [
-    "Sat 2026-12-05 18:00:00 UTC    9min Fri 2026-12-04 18:12:24 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Sat 2026-12-05 20:00:00 UTC 2h 9min Fri 2026-12-04 20:00:00 UTC      21h ago hydro-burst-1200.timer hydro-slot@1200.service",
-    "Sat 2026-12-05 22:00:00 UTC 4h 9min Fri 2026-12-04 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "Sun 2026-12-06 16:00:00 UTC     22h Sat 2026-12-05 16:00:00 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
-    "-                                 - Sat 2026-12-05 17:50:00 UTC       3s ago hydro-plan.timer       hydro-plan.service"
+    "Sun 2026-12-06 17:50:00 UTC 1h 49min Sat 2026-12-05 17:50:00 UTC 22h ago hydro-plan.timer       hydro-plan.service",
+    "Sun 2026-12-06 18:00:00 UTC 1h 59min Sat 2026-12-05 18:00:00 UTC 22h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Sun 2026-12-06 20:00:00 UTC 3h 59min Sat 2026-12-05 20:00:00 UTC 20h ago hydro-burst-1200.timer hydro-slot@1200.service",
+    "Sun 2026-12-06 22:00:00 UTC 5h 59min Sat 2026-12-05 22:00:00 UTC 18h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "-                                  - Sun 2026-12-06 16:00:00 UTC 38s ago hydro-morning.timer    hydro-morning.service"
   ]
 }
