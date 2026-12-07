@@ -1,8 +1,10 @@
 {
-  "generated_utc": "2026-12-07T16:00:35Z",
+  "generated_utc": "2026-12-07T17:50:02Z",
   "health": {
-    "verdict": "nominal",
-    "faults": [],
+    "verdict": "fault",
+    "faults": [
+      "no burst in the last 36 hours"
+    ],
     "notes": []
   },
   "morning": {
@@ -33,15 +35,16 @@
     "gain_db": 0.0
   },
   "plan": {
-    "source": "plan",
-    "date": "2026-12-06",
-    "date_from": "committed",
-    "bursts": 0,
-    "slots": [],
+    "source": "default",
+    "date": "2026-12-07",
+    "bursts": 2,
+    "slots": [
+      "1000",
+      "1400"
+    ],
     "exposure_us": null,
-    "reason": "accepted, dated by committed date",
-    "note": "no bursts today; have sampled many days like today, and larger waves / longer period swell incoming",
-    "resolved_utc": "2026-12-06T17:50:01Z"
+    "reason": "no plan set for today",
+    "resolved_utc": "2026-12-07T17:50:01Z"
   },
   "settings": {
     "exposure_us": 4000,
@@ -51,9 +54,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 24.9,
+    "soc_temp_c": 27.6,
     "throttled": "0x0",
-    "uptime": "up 2 days, 21 hours, 49 minutes",
+    "uptime": "up 2 days, 23 hours, 38 minutes",
     "pps_pulsing": true,
     "ip_address": "10.35.136.58",
     "ip_interface": "wlx289401cbd0de"
@@ -152,10 +155,10 @@
   ],
   "journal_anomalies_24h": 0,
   "timers": [
-    "Mon 2026-12-07 17:50:00 UTC 1h 49min Sun 2026-12-06 17:50:00 UTC 22h ago hydro-plan.timer       hydro-plan.service",
-    "Mon 2026-12-07 18:00:00 UTC 1h 59min Sun 2026-12-06 18:00:00 UTC 22h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Mon 2026-12-07 20:00:00 UTC 3h 59min Sun 2026-12-06 20:00:00 UTC 20h ago hydro-burst-1200.timer hydro-slot@1200.service",
-    "Mon 2026-12-07 22:00:00 UTC 5h 59min Sun 2026-12-06 22:00:00 UTC 18h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "-                                  - Mon 2026-12-07 16:00:00 UTC 37s ago hydro-morning.timer    hydro-morning.service"
+    "Mon 2026-12-07 18:00:00 UTC    9min Sun 2026-12-06 18:00:00 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Mon 2026-12-07 20:00:00 UTC 2h 9min Sun 2026-12-06 20:00:00 UTC      21h ago hydro-burst-1200.timer hydro-slot@1200.service",
+    "Mon 2026-12-07 22:00:00 UTC 4h 9min Sun 2026-12-06 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "Tue 2026-12-08 16:00:00 UTC     22h Mon 2026-12-07 16:00:00 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
+    "-                                 - Mon 2026-12-07 17:50:00 UTC       3s ago hydro-plan.timer       hydro-plan.service"
   ]
 }
