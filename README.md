@@ -20,6 +20,13 @@ changed by hand, and the button on the status page opens this file directly.
 }
 ```
 
+Notes: from just inspecting the imagery: this seems to be a good rule of thumb for exposure: 
+
+Sunny: 2500–3000 us
+Partly cloudy: 3500–4000 us (current default is 4000)
+Overcast:	5000–6000 us
+
+
 | Field | What it does |
 | --- | --- |
 | `date` | Today's date, Pacific time. The plan is ignored unless this matches, so a plan nobody updated expires on its own. |
