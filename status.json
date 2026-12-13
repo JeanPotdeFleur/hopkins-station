@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-12T17:50:01Z",
+  "generated_utc": "2026-12-13T16:02:36Z",
   "health": {
     "verdict": "nominal",
     "faults": [],
     "notes": []
   },
   "morning": {
-    "captured_utc": "2026-12-12T16:02:36Z",
+    "captured_utc": "2026-12-13T16:02:36Z",
     "cameras": [
       {
         "serial": "24260192",
         "frames": 52,
         "missed": 0,
-        "exposure_us": 11093.0,
+        "exposure_us": 11064.0,
         "gain_db": 0.0
       },
       {
@@ -20,16 +20,16 @@
         "frames": 52,
         "missed": 0,
         "exposure_us": 14997.0,
-        "gain_db": 4.0
+        "gain_db": 6.0
       }
     ],
     "radiometry": {
-      "sat_pct": 6.66,
-      "p50": 72,
+      "sat_pct": 0.26,
+      "p50": 44,
       "p999": 255,
       "pmax": 255
     },
-    "exposure_us": 11093.0,
+    "exposure_us": 11064.0,
     "gain_db": 0.0,
     "bracket": [
       {
@@ -39,16 +39,16 @@
           {
             "serial": "24260192",
             "sat_pct": 0.0,
-            "p50": 11,
-            "p999": 113,
-            "pmax": 152
+            "p50": 8,
+            "p999": 40,
+            "pmax": 79
           },
           {
             "serial": "24260193",
             "sat_pct": 0.0,
-            "p50": 10,
-            "p999": 37,
-            "pmax": 69
+            "p50": 9,
+            "p999": 48,
+            "pmax": 81
           }
         ]
       },
@@ -59,16 +59,16 @@
           {
             "serial": "24260192",
             "sat_pct": 0.0,
-            "p50": 17,
-            "p999": 79,
-            "pmax": 163
+            "p50": 15,
+            "p999": 115,
+            "pmax": 209
           },
           {
             "serial": "24260193",
             "sat_pct": 0.0,
-            "p50": 15,
-            "p999": 57,
-            "pmax": 112
+            "p50": 14,
+            "p999": 87,
+            "pmax": 255
           }
         ]
       },
@@ -78,17 +78,17 @@
         "cameras": [
           {
             "serial": "24260192",
-            "sat_pct": 0.06,
-            "p50": 40,
-            "p999": 245,
+            "sat_pct": 0.23,
+            "p50": 33,
+            "p999": 255,
             "pmax": 255
           },
           {
             "serial": "24260193",
-            "sat_pct": 0.18,
-            "p50": 26,
-            "p999": 255,
-            "pmax": 255
+            "sat_pct": 0.0,
+            "p50": 22,
+            "p999": 124,
+            "pmax": 217
           }
         ]
       }
@@ -114,9 +114,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 29.2,
+    "soc_temp_c": 23.8,
     "throttled": "0x0",
-    "uptime": "up 1 week, 23 hours, 38 minutes",
+    "uptime": "up 1 week, 1 day, 21 hours, 51 minutes",
     "pps_pulsing": true,
     "ip_address": "10.35.136.58",
     "ip_interface": "wlx289401cbd0de"
@@ -124,16 +124,40 @@
   "storage": [
     {
       "mount": "/mnt/vault",
-      "free_gb": 6224.2,
-      "used_pct": 22
+      "free_gb": 6069.4,
+      "used_pct": 24
     },
     {
       "mount": "/mnt/vault2",
-      "free_gb": 6233.2,
-      "used_pct": 22
+      "free_gb": 6078.3,
+      "used_pct": 24
     }
   ],
   "bursts": [
+    {
+      "id": "2026-12-12T22-00-06Z",
+      "volume": "/mnt/vault",
+      "note": "",
+      "slot": "1400",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4884,
+      "ended_utc": "2026-12-12T22:40:08Z"
+    },
+    {
+      "id": "2026-12-12T18-00-06Z",
+      "volume": "/mnt/vault2",
+      "note": "",
+      "slot": "1000",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4879,
+      "ended_utc": "2026-12-12T18:40:08Z"
+    },
     {
       "id": "2026-12-11T18-00-06Z",
       "volume": "/mnt/vault",
@@ -181,44 +205,20 @@
       "lost": 0,
       "mbps": 64.4898,
       "ended_utc": "2026-12-08T18:40:08Z"
-    },
-    {
-      "id": "2026-12-07T22-00-06Z",
-      "volume": "/mnt/vault",
-      "note": "",
-      "slot": "1400",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4872,
-      "ended_utc": "2026-12-07T22:40:08Z"
-    },
-    {
-      "id": "2026-12-07T18-00-06Z",
-      "volume": "/mnt/vault2",
-      "note": "",
-      "slot": "1000",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4929,
-      "ended_utc": "2026-12-07T18:40:08Z"
     }
   ],
   "verify": [
-    "[PASS] 2026-12-08T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "[PASS] 2026-12-09T22-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
+    "[PASS] 2026-12-12T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "",
-    "99/100 burst(s) passed"
+    "101/102 burst(s) passed"
   ],
   "journal_anomalies_24h": 0,
   "timers": [
-    "Sat 2026-12-12 18:00:00 UTC    9min Fri 2026-12-11 18:00:00 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Sat 2026-12-12 20:00:00 UTC 2h 9min Fri 2026-12-11 20:00:00 UTC      21h ago hydro-burst-1200.timer hydro-slot@1200.service",
-    "Sat 2026-12-12 22:00:00 UTC 4h 9min Fri 2026-12-11 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "Sun 2026-12-13 16:00:00 UTC     22h Sat 2026-12-12 16:00:00 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
-    "-                                 - Sat 2026-12-12 17:50:00 UTC       3s ago hydro-plan.timer       hydro-plan.service"
+    "Sun 2026-12-13 17:50:00 UTC 1h 47min Sat 2026-12-12 17:50:00 UTC      22h ago hydro-plan.timer       hydro-plan.service",
+    "Sun 2026-12-13 18:00:00 UTC 1h 57min Sat 2026-12-12 18:00:00 UTC      22h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Sun 2026-12-13 20:00:00 UTC 3h 57min Sat 2026-12-12 20:00:00 UTC      20h ago hydro-burst-1200.timer hydro-slot@1200.service",
+    "Sun 2026-12-13 22:00:00 UTC 5h 57min Sat 2026-12-12 22:00:00 UTC      18h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "-                                  - Sun 2026-12-13 16:00:00 UTC 2min 39s ago hydro-morning.timer    hydro-morning.service"
   ]
 }
