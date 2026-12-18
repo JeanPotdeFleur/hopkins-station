@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-17T17:50:05Z",
+  "generated_utc": "2026-12-18T16:02:36Z",
   "health": {
     "verdict": "nominal",
     "faults": [],
     "notes": []
   },
   "morning": {
-    "captured_utc": "2026-12-17T16:02:36Z",
+    "captured_utc": "2026-12-18T16:02:36Z",
     "cameras": [
       {
         "serial": "24260192",
         "frames": 52,
         "missed": 0,
-        "exposure_us": 13341.0,
+        "exposure_us": 12262.0,
         "gain_db": 0.0
       },
       {
@@ -20,16 +20,16 @@
         "frames": 52,
         "missed": 0,
         "exposure_us": 14997.0,
-        "gain_db": 5.9
+        "gain_db": 5.3
       }
     ],
     "radiometry": {
-      "sat_pct": 0.31,
-      "p50": 53,
+      "sat_pct": 4.92,
+      "p50": 80,
       "p999": 255,
       "pmax": 255
     },
-    "exposure_us": 13341.0,
+    "exposure_us": 12262.0,
     "gain_db": 0.0,
     "bracket": [
       {
@@ -39,16 +39,16 @@
           {
             "serial": "24260192",
             "sat_pct": 0.0,
-            "p50": 8,
-            "p999": 27,
-            "pmax": 77
+            "p50": 11,
+            "p999": 98,
+            "pmax": 114
           },
           {
             "serial": "24260193",
             "sat_pct": 0.0,
-            "p50": 5,
-            "p999": 37,
-            "pmax": 140
+            "p50": 6,
+            "p999": 42,
+            "pmax": 94
           }
         ]
       },
@@ -59,16 +59,16 @@
           {
             "serial": "24260192",
             "sat_pct": 0.0,
-            "p50": 16,
-            "p999": 88,
-            "pmax": 129
+            "p50": 19,
+            "p999": 94,
+            "pmax": 179
           },
           {
             "serial": "24260193",
             "sat_pct": 0.0,
-            "p50": 10,
-            "p999": 50,
-            "pmax": 101
+            "p50": 25,
+            "p999": 143,
+            "pmax": 245
           }
         ]
       },
@@ -78,17 +78,17 @@
         "cameras": [
           {
             "serial": "24260192",
-            "sat_pct": 0.01,
-            "p50": 24,
-            "p999": 195,
-            "pmax": 255
+            "sat_pct": 0.0,
+            "p50": 29,
+            "p999": 159,
+            "pmax": 254
           },
           {
             "serial": "24260193",
             "sat_pct": 0.0,
-            "p50": 16,
-            "p999": 122,
-            "pmax": 199
+            "p50": 28,
+            "p999": 103,
+            "pmax": 176
           }
         ]
       }
@@ -115,9 +115,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 30.4,
+    "soc_temp_c": 27.6,
     "throttled": "0x0",
-    "uptime": "up 1 week, 5 days, 23 hours, 38 minutes",
+    "uptime": "up 1 week, 6 days, 21 hours, 51 minutes",
     "pps_pulsing": true,
     "ip_address": "10.35.136.58",
     "ip_interface": "wlx289401cbd0de"
@@ -130,11 +130,23 @@
     },
     {
       "mount": "/mnt/vault2",
-      "free_gb": 5768.5,
-      "used_pct": 28
+      "free_gb": 5613.6,
+      "used_pct": 30
     }
   ],
   "bursts": [
+    {
+      "id": "2026-12-17T18-00-06Z",
+      "volume": "/mnt/vault2",
+      "note": "waiting for a better day",
+      "slot": "1000",
+      "completed": true,
+      "frames": 4800,
+      "target": 4800,
+      "lost": 0,
+      "mbps": 64.4873,
+      "ended_utc": "2026-12-17T18:40:08Z"
+    },
     {
       "id": "2026-12-16T18-00-06Z",
       "volume": "/mnt/vault",
@@ -194,32 +206,20 @@
       "lost": 0,
       "mbps": 64.4884,
       "ended_utc": "2026-12-12T22:40:08Z"
-    },
-    {
-      "id": "2026-12-12T18-00-06Z",
-      "volume": "/mnt/vault2",
-      "note": "",
-      "slot": "1000",
-      "completed": true,
-      "frames": 4800,
-      "target": 4800,
-      "lost": 0,
-      "mbps": 64.4879,
-      "ended_utc": "2026-12-12T18:40:08Z"
     }
   ],
   "verify": [
-    "[PASS] 2026-12-13T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "[PASS] 2026-12-15T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
+    "[PASS] 2026-12-17T18-00-06Z  4800/4800 frames  ring 1/60  64.5 MB/s  4020c9a",
     "",
-    "105/106 burst(s) passed"
+    "106/107 burst(s) passed"
   ],
   "journal_anomalies_24h": 0,
   "timers": [
-    "Thu 2026-12-17 18:00:00 UTC    9min Wed 2026-12-16 18:00:00 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Thu 2026-12-17 20:00:00 UTC 2h 9min Wed 2026-12-16 20:00:00 UTC      21h ago hydro-burst-1200.timer hydro-slot@1200.service",
-    "Thu 2026-12-17 22:00:00 UTC 4h 9min Wed 2026-12-16 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "Fri 2026-12-18 16:00:00 UTC     22h Thu 2026-12-17 16:00:00 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
-    "-                                 - Thu 2026-12-17 17:50:00 UTC       7s ago hydro-plan.timer       hydro-plan.service"
+    "Fri 2026-12-18 17:50:00 UTC 1h 47min Thu 2026-12-17 17:50:00 UTC      22h ago hydro-plan.timer       hydro-plan.service",
+    "Fri 2026-12-18 18:00:00 UTC 1h 57min Thu 2026-12-17 18:00:00 UTC      22h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Fri 2026-12-18 20:00:00 UTC 3h 57min Thu 2026-12-17 20:00:00 UTC      20h ago hydro-burst-1200.timer hydro-slot@1200.service",
+    "Fri 2026-12-18 22:00:00 UTC 5h 57min Thu 2026-12-17 22:00:00 UTC      18h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "-                                  - Fri 2026-12-18 16:00:00 UTC 2min 39s ago hydro-morning.timer    hydro-morning.service"
   ]
 }
