@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T16:02:36Z",
+  "generated_utc": "2026-12-26T17:50:05Z",
   "health": {
     "verdict": "nominal",
     "faults": [],
@@ -96,7 +96,7 @@
   },
   "plan": {
     "source": "plan",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "date_from": "committed",
     "bursts": 1,
     "slots": [
@@ -104,8 +104,8 @@
     ],
     "exposure_us": null,
     "reason": "accepted, dated by committed date",
-    "note": "morning burst has very high tide (king tide). Xm\u00c0S",
-    "resolved_utc": "2026-12-25T17:50:01Z"
+    "note": "not the most interesting day, but worth collecting data before crazy rain",
+    "resolved_utc": "2026-12-26T17:50:01Z"
   },
   "settings": {
     "exposure_us": 4000,
@@ -115,9 +115,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 29.8,
+    "soc_temp_c": 33.1,
     "throttled": "0x0",
-    "uptime": "up 3 weeks, 21 hours, 51 minutes",
+    "uptime": "up 3 weeks, 23 hours, 38 minutes",
     "pps_pulsing": true,
     "ip_address": "10.35.136.58",
     "ip_interface": "wlx289401cbd0de"
@@ -216,10 +216,10 @@
   ],
   "journal_anomalies_24h": 0,
   "timers": [
-    "Sat 2026-12-26 17:50:00 UTC 1h 47min Fri 2026-12-25 17:50:00 UTC      22h ago hydro-plan.timer       hydro-plan.service",
-    "Sat 2026-12-26 18:00:00 UTC 1h 57min Fri 2026-12-25 18:00:00 UTC      22h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Sat 2026-12-26 20:00:00 UTC 3h 57min Fri 2026-12-25 20:00:00 UTC      20h ago hydro-burst-1200.timer hydro-slot@1200.service",
-    "Sat 2026-12-26 22:00:00 UTC 5h 57min Fri 2026-12-25 22:00:00 UTC      18h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "-                                  - Sat 2026-12-26 16:00:00 UTC 2min 40s ago hydro-morning.timer    hydro-morning.service"
+    "Sat 2026-12-26 18:00:00 UTC    9min Fri 2026-12-25 18:00:00 UTC      23h ago hydro-burst-1000.timer hydro-slot@1000.service",
+    "Sat 2026-12-26 20:00:00 UTC 2h 9min Fri 2026-12-25 20:00:00 UTC      21h ago hydro-burst-1200.timer hydro-slot@1200.service",
+    "Sat 2026-12-26 22:00:00 UTC 4h 9min Fri 2026-12-25 22:00:00 UTC      19h ago hydro-burst-1400.timer hydro-slot@1400.service",
+    "Sun 2026-12-27 16:00:00 UTC     22h Sat 2026-12-26 16:00:00 UTC 1h 50min ago hydro-morning.timer    hydro-morning.service",
+    "-                                 - Sat 2026-12-26 17:50:00 UTC       8s ago hydro-plan.timer       hydro-plan.service"
   ]
 }
