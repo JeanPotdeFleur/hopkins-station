@@ -6,7 +6,7 @@
     "Anything missing or out of range falls back to two bursts at 10:00 and 14:00, with the reason shown on the status page."
   ],
 
-  "bursts": 2,
+  "bursts": 1,
   "_bursts": "0, 1, 2 or 3.  1 = 10:00.  2 = 10:00 and 14:00.  3 = 10:00, 12:00 and 14:00.  Each burst lasts 40 minutes.",
 
   "exposure_us": null,
