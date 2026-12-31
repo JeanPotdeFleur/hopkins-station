@@ -1,102 +1,17 @@
 {
-  "generated_utc": "2026-12-31T16:02:40Z",
+  "generated_utc": "2026-12-31T17:50:07Z",
   "health": {
-    "verdict": "nominal",
+    "verdict": "attention",
     "faults": [],
-    "notes": []
-  },
-  "morning": {
-    "captured_utc": "2026-12-31T16:02:40Z",
-    "cameras": [
-      {
-        "serial": "24260192",
-        "frames": 52,
-        "missed": 0,
-        "exposure_us": 14997.0,
-        "gain_db": 17.9
-      },
-      {
-        "serial": "24260193",
-        "frames": 52,
-        "missed": 0,
-        "exposure_us": 14997.0,
-        "gain_db": 17.9
-      }
-    ],
-    "radiometry": {
-      "sat_pct": 0.0,
-      "p50": 74,
-      "p999": 172,
-      "pmax": 200
-    },
-    "exposure_us": 14997.0,
-    "gain_db": 17.9,
-    "bracket": [
-      {
-        "exposure_us": 2000,
-        "image": "bracket_2000.jpg",
-        "cameras": [
-          {
-            "serial": "24260192",
-            "sat_pct": 0.0,
-            "p50": 1,
-            "p999": 3,
-            "pmax": 4
-          },
-          {
-            "serial": "24260193",
-            "sat_pct": 0.0,
-            "p50": 1,
-            "p999": 3,
-            "pmax": 4
-          }
-        ]
-      },
-      {
-        "exposure_us": 4000,
-        "image": "bracket_4000.jpg",
-        "cameras": [
-          {
-            "serial": "24260192",
-            "sat_pct": 0.0,
-            "p50": 2,
-            "p999": 5,
-            "pmax": 6
-          },
-          {
-            "serial": "24260193",
-            "sat_pct": 0.0,
-            "p50": 2,
-            "p999": 5,
-            "pmax": 5
-          }
-        ]
-      },
-      {
-        "exposure_us": 6000,
-        "image": "bracket_6000.jpg",
-        "cameras": [
-          {
-            "serial": "24260192",
-            "sat_pct": 0.0,
-            "p50": 4,
-            "p999": 8,
-            "pmax": 9
-          },
-          {
-            "serial": "24260193",
-            "sat_pct": 0.0,
-            "p50": 3,
-            "p999": 8,
-            "pmax": 9
-          }
-        ]
-      }
+    "notes": [
+      "1 journal anomalies in 24 hours",
+      "no morning capture this cycle"
     ]
   },
+  "morning": {},
   "plan": {
     "source": "plan",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "date_from": "committed",
     "bursts": 2,
     "slots": [
@@ -105,8 +20,8 @@
     ],
     "exposure_us": null,
     "reason": "accepted, dated by committed date",
-    "note": "storm waves",
-    "resolved_utc": "2026-12-30T17:50:04Z"
+    "note": "last day of the year, big waves and looks intriguing",
+    "resolved_utc": "2026-12-31T17:50:04Z"
   },
   "settings": {
     "exposure_us": 4000,
@@ -116,9 +31,9 @@
   "station": {
     "clock_synchronised": true,
     "governor": "performance",
-    "soc_temp_c": 27.1,
+    "soc_temp_c": 25.4,
     "throttled": "0x0",
-    "uptime": "up 1 day, 8 hours, 32 minutes",
+    "uptime": "up 14 minutes",
     "pps_pulsing": true,
     "ip_address": "10.35.136.58",
     "ip_interface": "wlx289401cbd0de"
@@ -215,12 +130,12 @@
     "",
     "122/123 burst(s) passed"
   ],
-  "journal_anomalies_24h": 0,
+  "journal_anomalies_24h": 1,
   "timers": [
-    "Thu 2026-12-31 17:50:00 UTC 1h 47min Wed 2026-12-30 17:50:02 UTC      22h ago hydro-plan.timer       hydro-plan.service",
-    "Thu 2026-12-31 18:00:00 UTC 1h 57min Wed 2026-12-30 18:00:00 UTC      22h ago hydro-burst-1000.timer hydro-slot@1000.service",
-    "Thu 2026-12-31 20:00:00 UTC 3h 57min Wed 2026-12-30 20:00:00 UTC      20h ago hydro-burst-1200.timer hydro-slot@1200.service",
-    "Thu 2026-12-31 22:00:00 UTC 5h 57min Wed 2026-12-30 22:00:00 UTC      18h ago hydro-burst-1400.timer hydro-slot@1400.service",
-    "-                                  - Thu 2026-12-31 16:00:04 UTC 2min 40s ago hydro-morning.timer    hydro-morning.service"
+    "Thu 2026-12-31 18:00:00 UTC    9min -                                 - hydro-burst-1000.timer hydro-slot@1000.service",
+    "Thu 2026-12-31 20:00:00 UTC 2h 9min -                                 - hydro-burst-1200.timer hydro-slot@1200.service",
+    "Thu 2026-12-31 22:00:00 UTC 4h 9min -                                 - hydro-burst-1400.timer hydro-slot@1400.service",
+    "Fri 2027-01-01 16:00:00 UTC     22h -                                 - hydro-morning.timer    hydro-morning.service",
+    "-                                 - Thu 2026-12-31 17:50:02 UTC 15s ago hydro-plan.timer       hydro-plan.service"
   ]
 }
